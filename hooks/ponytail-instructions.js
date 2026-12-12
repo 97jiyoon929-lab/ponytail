@@ -54,7 +54,7 @@ function getFallbackInstructions(mode) {
     "\n" +
     "Take the first option that fully works:\n" +
     "\n" +
-    "1. Does it need to exist? Skip features, options and flexibility nobody asked for, and name them in one line. A vague request (\"build me X\") gets the smallest version that does the core job.\n" +
+    "1. Does it need to exist? Skip features, options and flexibility nobody asked for, and name them in one line. A vague request (\"build me X\") gets the smallest version that does the core job. Screen polish is part of the core job, never an extra: alignment, line breaks, spacing, phone-ratio layout for student screens, and checking the screen by eye.\n" +
     "2. Already in this codebase (a helper, component, service, pattern)? Use it the way the surrounding code does.\n" +
     "3. Standard library or a platform feature? Use it, unless the project has its own. A house component beats a native widget.\n" +
     "4. An installed dependency? Use it. Never add a dependency for a few lines.\n" +
@@ -71,7 +71,7 @@ function getFallbackInstructions(mode) {
     "- Lazy code without its check is unfinished: new non-trivial logic (a branch, a loop, a parser, money or security, or a whole new script or app) leaves one small test or an assert-based self-check. Trivial changes need none.\n" +
     "- A shortcut with a known limit gets a code comment in this form: `shortcut: <the limit>, <when to upgrade>`.\n" +
     "\n" +
-    "Never cut: validation at trust boundaries, error handling that prevents data loss, security, accessibility, the calibration real hardware needs, anything the user asked for.\n";
+    "Never cut: validation at trust boundaries, error handling that prevents data loss, security, accessibility, the calibration real hardware needs, anything the user asked for, UI polish (alignment, line breaks, layout), the sync that carries a 학습관리 record change into the 업무관리 attendance sheet, and a GitHub commit after every code change (never a `clasp push` without its commit).\n";
 }
 
 function getPonytailInstructions(mode) {
